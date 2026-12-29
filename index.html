@@ -1,0 +1,329 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Rexton Motha Britto</title>
+<meta name="claude:search" content="Portfolio of Rexton Motha Britto, a mechanical engineer and AI/ML team lead. Covers digital twins for gas-turbine cogeneration and asphalt plants, refinery yield prediction, process optimisation, and CAD and engineering analysis. Also called a CV or resume page.">
+<style>
+  /* Layout: single column, a wide masthead, then sections separated by hairline rules. */
+  :root {
+    --bg: #f5f6f3;
+    --surface: #ffffff;
+    --ink: #1b2327;
+    --muted: #5a666b;
+    --accent: #0d6b66;
+    --line: #d6dcd8;
+    --display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --body: "Inter", "Helvetica Neue", Arial, sans-serif;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #12181b;
+      --surface: #182025;
+      --ink: #e8edeb;
+      --muted: #9aa7ab;
+      --accent: #5fc4bd;
+      --line: #2a353a;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #12181b;
+    --surface: #182025;
+    --ink: #e8edeb;
+    --muted: #9aa7ab;
+    --accent: #5fc4bd;
+    --line: #2a353a;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--body);
+    font-size: 16px;
+    line-height: 1.6;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  .wrap { max-width: 880px; margin: 0 auto; }
+
+  h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; line-height: 1.15; }
+  p { margin: 0; max-width: 65ch; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+  .masthead { padding: 64px 0 40px; border-bottom: 1px solid var(--line); }
+  .eyebrow {
+    font-family: var(--display);
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .name { font-size: clamp(40px, 8vw, 68px); font-weight: 600; letter-spacing: -0.02em; margin-top: 12px; }
+  .role { font-size: 20px; color: var(--muted); margin-top: 12px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 24px; color: var(--muted); font-size: 15px; }
+  .meta span + span::before { content: "·"; margin-right: 24px; color: var(--line); }
+
+  section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: 0; }
+  .label { font-family: var(--display); font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 24px; }
+  .lead { font-size: 19px; line-height: 1.55; }
+
+  .job { display: grid; grid-template-columns: minmax(0, 200px) minmax(0, 1fr); gap: 8px 40px; padding: 28px 0; border-top: 1px solid var(--line); }
+  .job:first-of-type { border-top: 0; padding-top: 0; }
+  .job-meta { color: var(--muted); font-size: 15px; }
+  .job-meta strong { display: block; color: var(--ink); font-family: var(--display); font-size: 18px; font-weight: 600; }
+  .job-title { font-family: var(--display); font-size: 20px; font-weight: 600; margin-bottom: 12px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 8px; max-width: 68ch; }
+  li::marker { color: var(--accent); }
+
+  .tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .tag { font-size: 13px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 24px; min-width: 0; }
+  .card h3 { font-size: 19px; margin-bottom: 10px; }
+  .card p { color: var(--muted); font-size: 15px; margin-bottom: 14px; }
+  .card ul { font-size: 15px; color: var(--ink); padding-left: 18px; }
+
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 28px 40px; }
+  .skills h3 { font-size: 17px; margin-bottom: 10px; }
+  .skills p { font-size: 15px; color: var(--muted); }
+
+  .edu { display: grid; gap: 20px; }
+  .edu-item strong { font-family: var(--display); font-size: 18px; font-weight: 600; display: block; }
+  .edu-item span { color: var(--muted); font-size: 15px; }
+
+  footer { padding: 40px 0 56px; color: var(--muted); font-size: 14px; }
+  .copy {
+    font: inherit; font-size: 15px; color: var(--accent);
+    background: none; border: 1px solid var(--line); border-radius: 4px;
+    padding: 6px 12px; cursor: pointer; margin-left: 8px;
+  }
+  .copy:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  @media (max-width: 640px) {
+    .job { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+    .masthead { padding-top: 40px; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+
+<div class="wrap">
+  <header class="masthead">
+    <p class="eyebrow">Portfolio</p>
+    <h1 class="name">Rexton Motha Britto</h1>
+    <p class="role">Mechanical Engineer · AI/ML Team Lead · Data Scientist</p>
+    <div class="meta">
+      <span>Bengaluru, India</span>
+      <span>B.Tech Mechanical Engineering, NIT Trichy (2022–2026)</span>
+      <span><a href="https://www.linkedin.com/in/rexton-motha-4bab05253" target="_blank" rel="noopener">LinkedIn</a></span>
+    </div>
+  </header>
+
+  <section>
+    <p class="label">About</p>
+    <p class="lead">Mechanical engineer and AI/ML team lead with experience delivering digital-twin and machine-learning systems for industrial operations, including gas-turbine cogeneration, asphalt production and refinery processing. Skilled in time-ordered model validation, process optimisation and engineering analysis, with a focus on energy efficiency, yield and product quality. Proficient in Python, SQL, Dataiku, CAD and Excel.</p>
+  </section>
+
+  <section>
+    <p class="label">Experience</p>
+
+    <article class="job">
+      <div class="job-meta"><strong>Team Lead (AI/ML)</strong>Texas, USA</div>
+      <div>
+        <h3 class="job-title">Asphalt Plant Digital Twin</h3>
+        <p class="job-meta" style="margin-bottom:12px">LivNSense GreenOps Technologies Ltd. · Austin Asphalt Project</p>
+        <ul>
+          <li>Led the team that built an AI monitoring and recommendation system for an asphalt drum-mix plant in Austin. The goal was to reduce gas use and keep mix quality stable.</li>
+          <li>Built an OCR pipeline that reads the plant's gas meter from camera images. It reached 98% accuracy on 500 verified images, with correction logic for misreads and missing images.</li>
+          <li>Delivered machine-learning models for gas consumption, drum shell temperature and final aggregate temperature, with design and test documentation.</li>
+          <li>Delivered a live plant dashboard with a digital twin, moisture prediction, drum-shell recommendations, KPI and energy analytics, and role-based page access.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="job-meta"><strong>Team Lead (AI/ML)</strong>Bengaluru, India</div>
+      <div>
+        <h3 class="job-title">ABB Cogeneration Digital Twin</h3>
+        <p class="job-meta" style="margin-bottom:12px">LivNSense GreenOps Technologies Ltd. · ABB Project</p>
+        <ul>
+          <li>Led the team that built a surrogate digital twin of a two-gas-turbine cogeneration plant. It was trained on 14 days of 5-second historian data, about 242,000 rows and 148 signals.</li>
+          <li>Built scikit-learn MLP models for steam flow, net export and pressure. They reached held-out R² scores of 0.971, 0.987 and 0.982.</li>
+          <li>Found and removed a data leak from same-time measured drivers that had inflated accuracy, and enforced time-ordered validation.</li>
+          <li>Designed an API agent that reads plant process diagrams, validates extracted tags against historian columns and flags unresolved connections for engineer review.</li>
+          <li>Delivered a digital twin tracker UI for following model runs, accuracy metrics and validation status over time.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="job-meta"><strong>Data Scientist (AI/ML)</strong>Abu Dhabi, UAE</div>
+      <div>
+        <h3 class="job-title">ADNOC Delayed Coker Pipeline</h3>
+        <p class="job-meta" style="margin-bottom:12px">LivNSense GreenOps Technologies Ltd. · ADNOC Project</p>
+        <ul>
+          <li>Built an end-to-end ML pipeline on Dataiku that maps feed-blend ratios to coker yield and quality. It is served through one REST API with 20 predictions.</li>
+          <li>Trained and compared XGBoost, CatBoost, Random Forest and Gradient Boosting models. Used SHAP, correlation and time-series analysis to find the drivers of CPC quality.</li>
+          <li>Derived kiln operating ranges from percentile analysis and added engineering rules for VBD, real density and sulphur, with ratio-based soft limits for GPC sulphur. Sulphur stayed inside the band on 94.7% of 1,733 days.</li>
+          <li>Delivered the predictions behind the VBD AI Optimizer prediction screens, comparing model output with lab values for two production lines.</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section>
+    <p class="label">Internships</p>
+    <article class="job">
+      <div class="job-meta"><strong>Engineering Cost and Tender Analysis</strong>Dec 2023 – Jan 2024 · Doha, Qatar</div>
+      <div>
+        <h3 class="job-title">Gulf Helicopters</h3>
+        <ul>
+          <li>Assessed the technical and commercial feasibility of an S-92 helicopter tender, covering fleet size, crew deployment, maintenance and training costs.</li>
+          <li>Prepared and presented a techno-commercial evaluation report to the Director of Engineering for a proposed 52-helicopter defence fleet.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="job">
+      <div class="job-meta"><strong>Process Optimisation</strong>Jul 2025 – Sep 2025 · Chennai, India</div>
+      <div>
+        <h3 class="job-title">Chennai Petroleum Corporation Limited</h3>
+        <ul>
+          <li>Analysed CDU operating conditions to find the technical and cost drivers of distillate yield and energy use.</li>
+          <li>Recommended temperature-control and feed-preheating changes that supported a 1.8% increase in yield and a 5% reduction in energy consumption.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="job">
+      <div class="job-meta"><strong>Process Engineering</strong>Dec 2024 – Jan 2025 · Chennai, India</div>
+      <div>
+        <h3 class="job-title">Madras Fertilizers Limited</h3>
+        <ul>
+          <li>Performed material and energy-balance analysis to find natural-gas and raw-material cost drivers.</li>
+          <li>Recommended setpoint changes that reduced raw-material use by 1.5% while keeping product quality within requirements.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="job">
+      <div class="job-meta"><strong>Data and Process</strong>Nov 2023 – Dec 2024 · Tuticorin, India</div>
+      <div>
+        <h3 class="job-title">Southern Petrochemical Industries Corporation</h3>
+        <ul>
+          <li>Ran root-cause analysis to reduce off-spec production in the Urea Plant.</li>
+          <li>Recommended real-time analytics integration and additional moisture sensing. Off-spec batches fell by 40%.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="job">
+      <div class="job-meta"><strong>Quality Inspection</strong>Jul 2024 – Aug 2024 · Chennai, India</div>
+      <div>
+        <h3 class="job-title">Hyundai</h3>
+        <ul>
+          <li>Inspected finished vehicles for surface, assembly and sensor-related defects, and assessed their effect on rework and quality cost.</li>
+          <li>Proposed an AI-enabled inspection concept to improve defect-detection accuracy.</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section>
+    <p class="label">Projects</p>
+    <div class="grid">
+      <article class="card">
+        <h3>CLIP BIKE</h3>
+        <p>Design and analysis of a bicycle mounting and drive assembly.</p>
+        <ul>
+          <li>Created 2D and 3D CAD models for the mounting bracket, motor placement, wheel-contact mechanism and assembly layout.</li>
+          <li>Used ANSYS to evaluate stress, deformation and factor of safety under working loads.</li>
+          <li>Compared design alternatives on strength, weight, load distribution and production feasibility.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Energy Harvesting</h3>
+        <p>A prototype that converts mechanical pressure into electrical energy.</p>
+        <ul>
+          <li>Designed the prototype and its 3D CAD mounting arrangement.</li>
+          <li>Ran 20+ experiments up to 0.5 MPa. Output ranged from a few millivolts to about 10 V.</li>
+          <li>Mapped power density across mechanical frequencies and load resistances. Assessed scaling toward structural health monitoring and self-powered sensor nodes.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <p class="label">Skills</p>
+    <div class="skills">
+      <div>
+        <h3>Cost engineering</h3>
+        <p>Should-costing, cost breakdown structures, material and process cost estimation, value engineering, tender feasibility, techno-commercial analysis.</p>
+      </div>
+      <div>
+        <h3>Data and machine learning</h3>
+        <p>Python, SQL, Pandas, NumPy, scikit-learn, XGBoost, CatBoost, SHAP, Dataiku DSS, REST API deployment.</p>
+      </div>
+      <div>
+        <h3>Engineering tools</h3>
+        <p>SolidWorks, AutoCAD, ANSYS, Microsoft Excel.</p>
+      </div>
+      <div>
+        <h3>Mechanical and aerospace</h3>
+        <p>Predictive maintenance, manufacturing processes, engineering drawing interpretation, structural analysis, aircraft operations and maintenance cost drivers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="label">Education</p>
+    <div class="edu">
+      <div class="edu-item">
+        <strong>B.Tech, Mechanical Engineering</strong>
+        <span>National Institute of Technology, Trichy · 2022–2026 · CGPA 6.58/10</span>
+      </div>
+      <div class="edu-item">
+        <strong>Class XII</strong>
+        <span>Al Khor International School, Qatar · 2021–2022 · 82%</span>
+      </div>
+      <div class="edu-item">
+        <strong>Class X</strong>
+        <span>Al Khor International School, Qatar · 2019–2020 · 80%</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="label">Leadership and recognition</p>
+    <ul>
+      <li>Deputy Manager, Organizing Committee, Pragyan 23, NIT Trichy. Coordinated logistics and cross-functional execution for a large student-run techno-management festival.</li>
+      <li>Publicity Coordinator, Synergy 24. Managed online and offline promotion and supported a footfall of about 2,000 students.</li>
+      <li>Gold Medalist, National Aquathlon (500 m swim, 2.5 km run). Recipient of the Duke of Edinburgh International Award. Grade 5 Plectrum Guitarist, Trinity College London.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Contact: rextonbm@gmail.com <button class="copy" type="button" id="copy-email">Copy email</button></p>
+  </footer>
+</div>
+
+<script>
+  (function () {
+    var btn = document.getElementById("copy-email");
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      var text = "rextonbm@gmail.com";
+      var done = function () { btn.textContent = "Copied"; setTimeout(function () { btn.textContent = "Copy email"; }, 1800); };
+      try {
+        navigator.clipboard.writeText(text).then(done, function () { btn.textContent = text; });
+      } catch (e) {
+        btn.textContent = text;
+      }
+    });
+  })();
+</script>
+
+</body></html>
